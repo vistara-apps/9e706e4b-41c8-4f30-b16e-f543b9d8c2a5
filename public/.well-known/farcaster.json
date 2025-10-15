@@ -1,0 +1,16 @@
+{
+  "accountAssociation": {
+    "header": "Sign in to Farcaster Quest: Token Forging to start your adventure!",
+    "payload": "{\"domain\":\"farquest.app\"}",
+    "signature": "0x..."
+  },
+  "frame": {
+    "version": "vNext",
+    "name": "Farcaster Quest",
+    "iconUrl": "https://farquest.app/icon.png",
+    "splashImageUrl": "https://farquest.app/splash.png",
+    "splashBackgroundColor": "#0A0A10",
+    "homeUrl": "https://farquest.app/home",
+    "webhookUrl": "https://farquest.app/api/minikit-webhook"
+  }
+}
