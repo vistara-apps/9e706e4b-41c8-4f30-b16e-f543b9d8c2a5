@@ -1,0 +1,14 @@
+{
+  "name": "Farcaster Quest: Token Forging",
+  "description": "Farcaster Quest: Token Forging is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://9e706e4b-41c8-4f30-b16e-f543b9d8c2a5.vercel.app",
+  "properties": {
+    "app": {
+      "name": "Farcaster Quest: Token Forging",
+      "description": "Farcaster Quest: Token Forging is a Base Mini App built with Zara.",
+      "url": "https://9e706e4b-41c8-4f30-b16e-f543b9d8c2a5.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

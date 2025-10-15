@@ -10,7 +10,7 @@
     "iconUrl": "https://farquest.app/icon.png",
     "splashImageUrl": "https://farquest.app/splash.png",
     "splashBackgroundColor": "#0A0A10",
-    "homeUrl": "https://farquest.app/home",
-    "webhookUrl": "https://farquest.app/api/minikit-webhook"
+    "homeUrl": "https://app-b9d8c2a5-qflp.vercel.app",
+    "webhookUrl": "https://app-b9d8c2a5-qflp.vercel.app/api/webhook"
   }
 }
